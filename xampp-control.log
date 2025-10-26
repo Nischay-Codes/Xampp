@@ -1,0 +1,278 @@
+23:18:32  [main] 	Initializing Control Panel
+23:18:32  [main] 	Windows Version:  Home  64-bit
+23:18:32  [main] 	XAMPP Version: 8.2.12
+23:18:32  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+23:18:32  [main] 	Running with Administrator rights - good!
+23:18:32  [main] 	XAMPP Installation Directory: "c:\xampp\"
+23:18:32  [main] 	Checking for prerequisites
+23:18:32  [main] 	All prerequisites found
+23:18:32  [main] 	Initializing Modules
+23:18:32  [mysql] 	Problem detected!
+23:18:32  [mysql] 	Port 3306 in use by "Unable to open process"!
+23:18:32  [mysql] 	MySQL WILL NOT start without the configured ports free!
+23:18:32  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+23:18:32  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+23:18:32  [main] 	Starting Check-Timer
+23:18:32  [main] 	Control Panel Ready
+23:18:39  [mysql] 	Problem detected!
+23:18:39  [mysql] 	Port 3306 in use by "Unable to open process"!
+23:18:39  [mysql] 	MySQL WILL NOT start without the configured ports free!
+23:18:39  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+23:18:39  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+23:18:39  [mysql] 	Attempting to start MySQL app...
+23:18:39  [mysql] 	Status change detected: running
+23:18:41  [mysql] 	Status change detected: stopped
+23:18:41  [mysql] 	Error: MySQL shutdown unexpectedly.
+23:18:41  [mysql] 	This may be due to a blocked port, missing dependencies, 
+23:18:41  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+23:18:41  [mysql] 	Press the Logs button to view error logs and check
+23:18:41  [mysql] 	the Windows Event Viewer for more clues
+23:18:41  [mysql] 	If you need more help, copy and post this
+23:18:41  [mysql] 	entire log window on the forums
+23:18:44  [mysql] 	Installing service...
+23:18:45  [mysql] 	Successful!
+23:18:49  [Apache] 	Installing service...
+23:18:51  [Apache] 	Successful!
+23:18:55  [Tomcat] 	Installing service...
+23:18:56  [Tomcat] 	Service was NOT (un)installed!
+23:18:58  [filezilla] 	Setting Service Name...
+23:18:58  [filezilla] 	Setting Service Display Name...
+23:18:58  [filezilla] 	Installing service...
+23:18:59  [filezilla] 	Successful!
+23:19:04  [Apache] 	Attempting to start Apache service...
+23:19:05  [Apache] 	Status change detected: running
+23:19:07  [mysql] 	Problem detected!
+23:19:07  [mysql] 	Port 3306 in use by "Unable to open process"!
+23:19:07  [mysql] 	MySQL WILL NOT start without the configured ports free!
+23:19:07  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+23:19:07  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+23:19:07  [mysql] 	Attempting to start MySQL service...
+23:19:08  [mysql] 	Status change detected: running
+23:19:14  [mysql] 	Status change detected: stopped
+23:19:14  [mysql] 	Error: MySQL shutdown unexpectedly.
+23:19:14  [mysql] 	This may be due to a blocked port, missing dependencies, 
+23:19:14  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+23:19:14  [mysql] 	Press the Logs button to view error logs and check
+23:19:14  [mysql] 	the Windows Event Viewer for more clues
+23:19:14  [mysql] 	If you need more help, copy and post this
+23:19:14  [mysql] 	entire log window on the forums
+23:19:35  [mysql] 	Problem detected!
+23:19:35  [mysql] 	Port 3306 in use by "Unable to open process"!
+23:19:35  [mysql] 	MySQL WILL NOT start without the configured ports free!
+23:19:35  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+23:19:35  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+23:19:35  [mysql] 	Attempting to start MySQL service...
+23:19:36  [mysql] 	Status change detected: running
+23:19:43  [mysql] 	Status change detected: stopped
+23:19:43  [mysql] 	Error: MySQL shutdown unexpectedly.
+23:19:43  [mysql] 	This may be due to a blocked port, missing dependencies, 
+23:19:43  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+23:19:43  [mysql] 	Press the Logs button to view error logs and check
+23:19:43  [mysql] 	the Windows Event Viewer for more clues
+23:19:43  [mysql] 	If you need more help, copy and post this
+23:19:43  [mysql] 	entire log window on the forums
+23:23:49  [mysql] 	Attempting to start MySQL service...
+23:23:50  [mysql] 	Status change detected: running
+19:11:26  [Apache] 	Attempting to stop Apache service...
+19:11:27  [mysql] 	Attempting to stop MySQL service...
+19:11:29  [mysql] 	Status change detected: stopped
+19:11:30  [Apache] 	Status change detected: stopped
+19:17:41  [main] 	Deinitializing Modules
+19:17:41  [main] 	Deinitializing Control Panel
+
+22:45:50  [main] 	Initializing Control Panel
+22:45:50  [main] 	Windows Version:  Home  64-bit
+22:45:50  [main] 	XAMPP Version: 8.2.12
+22:45:50  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+22:45:50  [main] 	You are not running with administrator rights! This will work for
+22:45:50  [main] 	most application stuff but whenever you do something with services
+22:45:50  [main] 	there will be a security dialogue or things will break! So think 
+22:45:50  [main] 	about running this application with administrator rights!
+22:45:50  [main] 	XAMPP Installation Directory: "c:\xampp\"
+22:45:50  [main] 	Checking for prerequisites
+22:45:54  [main] 	All prerequisites found
+22:45:54  [main] 	Initializing Modules
+22:45:54  [mysql] 	Problem detected!
+22:45:54  [mysql] 	Port 3306 in use by "Unable to open process"!
+22:45:54  [mysql] 	MySQL WILL NOT start without the configured ports free!
+22:45:54  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+22:45:54  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+22:45:54  [main] 	Starting Check-Timer
+22:45:54  [main] 	Control Panel Ready
+22:49:43  [mercury] 	Attempting to start Mercury app...
+22:49:44  [mercury] 	Status change detected: running
+22:49:56  [Tomcat] 	Attempting to start Tomcat app...
+22:50:01  [filezilla] 	Attempting to start FileZilla app...
+22:50:02  [mysql] 	Problem detected!
+22:50:02  [mysql] 	Port 3306 in use by "Unable to open process"!
+22:50:02  [mysql] 	MySQL WILL NOT start without the configured ports free!
+22:50:02  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+22:50:02  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+22:50:02  [mysql] 	Attempting to start MySQL app...
+22:50:02  [mysql] 	Status change detected: running
+22:50:02  [filezilla] 	Status change detected: running
+22:50:02  [Apache] 	Attempting to start Apache app...
+22:50:02  [Apache] 	Status change detected: running
+22:50:04  [mysql] 	Status change detected: stopped
+22:50:04  [mysql] 	Error: MySQL shutdown unexpectedly.
+22:50:04  [mysql] 	This may be due to a blocked port, missing dependencies, 
+22:50:04  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+22:50:04  [mysql] 	Press the Logs button to view error logs and check
+22:50:04  [mysql] 	the Windows Event Viewer for more clues
+22:50:04  [mysql] 	If you need more help, copy and post this
+22:50:04  [mysql] 	entire log window on the forums
+22:50:10  [mysql] 	Problem detected!
+22:50:10  [mysql] 	Port 3306 in use by "Unable to open process"!
+22:50:10  [mysql] 	MySQL WILL NOT start without the configured ports free!
+22:50:10  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+22:50:10  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+22:50:10  [mysql] 	Attempting to start MySQL app...
+22:50:10  [mysql] 	Status change detected: running
+22:50:13  [mysql] 	Status change detected: stopped
+22:50:13  [mysql] 	Error: MySQL shutdown unexpectedly.
+22:50:13  [mysql] 	This may be due to a blocked port, missing dependencies, 
+22:50:13  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+22:50:13  [mysql] 	Press the Logs button to view error logs and check
+22:50:13  [mysql] 	the Windows Event Viewer for more clues
+22:50:13  [mysql] 	If you need more help, copy and post this
+22:50:13  [mysql] 	entire log window on the forums
+22:50:13  [Tomcat] 	Attempting to start Tomcat app...
+22:50:16  [Tomcat] 	Status change detected: running
+22:50:19  [mysql] 	Problem detected!
+22:50:19  [mysql] 	Port 3306 in use by "Unable to open process"!
+22:50:19  [mysql] 	MySQL WILL NOT start without the configured ports free!
+22:50:19  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+22:50:19  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+22:50:19  [mysql] 	Attempting to start MySQL app...
+22:50:19  [mysql] 	Status change detected: running
+22:50:21  [mysql] 	Status change detected: stopped
+22:50:21  [mysql] 	Error: MySQL shutdown unexpectedly.
+22:50:21  [mysql] 	This may be due to a blocked port, missing dependencies, 
+22:50:21  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+22:50:21  [mysql] 	Press the Logs button to view error logs and check
+22:50:21  [mysql] 	the Windows Event Viewer for more clues
+22:50:21  [mysql] 	If you need more help, copy and post this
+22:50:21  [mysql] 	entire log window on the forums
+23:00:43  [Tomcat] 	Tomcat Started/Stopped with errors, return code: -1073741510
+23:00:43  [Tomcat] 	Make sure you have Java JDK or JRE installed and the required ports are free
+23:00:43  [Tomcat] 	Check the "/xampp/tomcat/logs" folder for more information
+23:00:43  [Tomcat] 	Status change detected: stopped
+23:00:43  [Tomcat] 	Error: Tomcat shutdown unexpectedly.
+23:00:43  [Tomcat] 	This may be due to a blocked port, missing dependencies, 
+23:00:43  [Tomcat] 	improper privileges, a crash, or a shutdown by another method.
+23:00:43  [Tomcat] 	Press the Logs button to view error logs and check
+23:00:43  [Tomcat] 	the Windows Event Viewer for more clues
+23:00:43  [Tomcat] 	If you need more help, copy and post this
+23:00:43  [Tomcat] 	entire log window on the forums
+23:00:45  [mercury] 	Attempting to stop Mercury (PID: 8864)
+23:00:46  [mercury] 	Status change detected: stopped
+23:00:46  [filezilla] 	Attempting to stop FileZilla app...
+23:00:46  [filezilla] 	Status change detected: stopped
+23:00:47  [Apache] 	Attempting to stop Apache (PID: 15048)
+23:00:47  [Apache] 	Attempting to stop Apache (PID: 2240)
+23:00:47  [Apache] 	Status change detected: stopped
+23:11:51  [Apache] 	Status change detected: running
+23:11:55  [mysql] 	Status change detected: running
+23:11:56  [mysql] 	Status change detected: stopped
+23:11:56  [mysql] 	Error: MySQL shutdown unexpectedly.
+23:11:56  [mysql] 	This may be due to a blocked port, missing dependencies, 
+23:11:56  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+23:11:56  [mysql] 	Press the Logs button to view error logs and check
+23:11:56  [mysql] 	the Windows Event Viewer for more clues
+23:11:56  [mysql] 	If you need more help, copy and post this
+23:11:56  [mysql] 	entire log window on the forums
+23:12:36  [Apache] 	Status change detected: stopped
+23:13:46  [mysql] 	Status change detected: running
+23:13:48  [mysql] 	Status change detected: stopped
+23:13:48  [mysql] 	Error: MySQL shutdown unexpectedly.
+23:13:48  [mysql] 	This may be due to a blocked port, missing dependencies, 
+23:13:48  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+23:13:48  [mysql] 	Press the Logs button to view error logs and check
+23:13:48  [mysql] 	the Windows Event Viewer for more clues
+23:13:48  [mysql] 	If you need more help, copy and post this
+23:13:48  [mysql] 	entire log window on the forums
+23:14:30  [mysql] 	Status change detected: running
+23:14:32  [mysql] 	Status change detected: stopped
+23:14:32  [mysql] 	Error: MySQL shutdown unexpectedly.
+23:14:32  [mysql] 	This may be due to a blocked port, missing dependencies, 
+23:14:32  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+23:14:32  [mysql] 	Press the Logs button to view error logs and check
+23:14:32  [mysql] 	the Windows Event Viewer for more clues
+23:14:32  [mysql] 	If you need more help, copy and post this
+23:14:32  [mysql] 	entire log window on the forums
+19:17:43  [main] 	Deinitializing Modules
+19:17:43  [main] 	Deinitializing Control Panel
+
+23:11:40  [main] 	Initializing Control Panel
+23:11:40  [main] 	Windows Version:  Home  64-bit
+23:11:40  [main] 	XAMPP Version: 8.2.12
+23:11:40  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+23:11:40  [main] 	You are not running with administrator rights! This will work for
+23:11:40  [main] 	most application stuff but whenever you do something with services
+23:11:40  [main] 	there will be a security dialogue or things will break! So think 
+23:11:40  [main] 	about running this application with administrator rights!
+23:11:40  [main] 	XAMPP Installation Directory: "c:\xampp\"
+23:11:40  [main] 	Checking for prerequisites
+23:11:43  [main] 	All prerequisites found
+23:11:43  [main] 	Initializing Modules
+23:11:43  [mysql] 	Problem detected!
+23:11:43  [mysql] 	Port 3306 in use by "Unable to open process"!
+23:11:43  [mysql] 	MySQL WILL NOT start without the configured ports free!
+23:11:43  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+23:11:43  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+23:11:43  [main] 	Starting Check-Timer
+23:11:43  [main] 	Control Panel Ready
+23:11:51  [Apache] 	Attempting to start Apache app...
+23:11:52  [Apache] 	Status change detected: running
+23:11:53  [mysql] 	Problem detected!
+23:11:53  [mysql] 	Port 3306 in use by "Unable to open process"!
+23:11:53  [mysql] 	MySQL WILL NOT start without the configured ports free!
+23:11:53  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+23:11:53  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+23:11:53  [mysql] 	Attempting to start MySQL app...
+23:11:55  [mysql] 	Status change detected: running
+23:11:57  [mysql] 	Status change detected: stopped
+23:11:57  [mysql] 	Error: MySQL shutdown unexpectedly.
+23:11:57  [mysql] 	This may be due to a blocked port, missing dependencies, 
+23:11:57  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+23:11:57  [mysql] 	Press the Logs button to view error logs and check
+23:11:57  [mysql] 	the Windows Event Viewer for more clues
+23:11:57  [mysql] 	If you need more help, copy and post this
+23:11:57  [mysql] 	entire log window on the forums
+23:12:35  [Apache] 	Attempting to stop Apache (PID: 12532)
+23:12:35  [Apache] 	Attempting to stop Apache (PID: 12964)
+23:12:36  [Apache] 	Status change detected: stopped
+23:13:12  [main] 	Executing "services.msc"
+23:13:46  [mysql] 	Problem detected!
+23:13:46  [mysql] 	Port 3306 in use by "Unable to open process"!
+23:13:46  [mysql] 	MySQL WILL NOT start without the configured ports free!
+23:13:46  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+23:13:46  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+23:13:46  [mysql] 	Attempting to start MySQL app...
+23:13:46  [mysql] 	Status change detected: running
+23:13:48  [mysql] 	Status change detected: stopped
+23:13:48  [mysql] 	Error: MySQL shutdown unexpectedly.
+23:13:48  [mysql] 	This may be due to a blocked port, missing dependencies, 
+23:13:48  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+23:13:49  [mysql] 	Press the Logs button to view error logs and check
+23:13:49  [mysql] 	the Windows Event Viewer for more clues
+23:13:49  [mysql] 	If you need more help, copy and post this
+23:13:49  [mysql] 	entire log window on the forums
+23:14:30  [mysql] 	Problem detected!
+23:14:30  [mysql] 	Port 3306 in use by "Unable to open process"!
+23:14:30  [mysql] 	MySQL WILL NOT start without the configured ports free!
+23:14:30  [mysql] 	You need to uninstall/disable/reconfigure the blocking application
+23:14:30  [mysql] 	or reconfigure MySQL and the Control Panel to listen on a different port
+23:14:30  [mysql] 	Attempting to start MySQL app...
+23:14:30  [mysql] 	Status change detected: running
+23:14:32  [mysql] 	Status change detected: stopped
+23:14:32  [mysql] 	Error: MySQL shutdown unexpectedly.
+23:14:32  [mysql] 	This may be due to a blocked port, missing dependencies, 
+23:14:32  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+23:14:32  [mysql] 	Press the Logs button to view error logs and check
+23:14:32  [mysql] 	the Windows Event Viewer for more clues
+23:14:32  [mysql] 	If you need more help, copy and post this
+23:14:32  [mysql] 	entire log window on the forums
+19:17:45  [main] 	Deinitializing Modules
+19:17:45  [main] 	Deinitializing Control Panel
+
